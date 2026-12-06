@@ -41,7 +41,10 @@ El proyecto facilita la organización de la información académica en un solo s
 1. Instala las dependencias con `npm install`.
 2. Ejecuta `npm start` o `npm run dev`.
 3. Abre `http://localhost:3000` en el navegador.
-4. En la primera ejecución, el terminal muestra las contraseñas aleatorias de las cuentas iniciales `admin` y `usuario`. Guárdalas. La base queda en `mi-api-personas/bd_personas.sqlite`.
+4. En la primera ejecución, el terminal muestra las contraseñas aleatorias de las cuentas iniciales:
+usuario:admin      contraseña:AdminDemo123!
+usuario:usuario    contraseña:UsuarioDemo123!
+Guárdalas. La base queda en `mi-api-personas/bd_personas.sqlite`.
 
 Para definir las contraseñas antes de crear la base de datos, configura `ADMIN_PASSWORD`, `USER_PASSWORD` y `JWT_SECRET` en el entorno. En Windows PowerShell, por ejemplo:
 
@@ -57,7 +60,7 @@ La aplicación mantiene las contraseñas con hash scrypt y entrega tokens Bearer
 ## Perfiles
 
 - **Administrador (`admin`)**: consulta y modifica estudiantes, cursos, inscripciones y calificaciones; también administra usuarios.
-- **Usuario global (`user`)**: consulta información y estadísticas, pero no puede realizar operaciones de escritura.
+- **Usuario global (`usuario`)**: consulta información y estadísticas, pero no puede realizar operaciones de escritura.
 - El formulario público de registro crea exclusivamente usuarios globales.
 
 ## Endpoints principales
