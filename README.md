@@ -43,9 +43,9 @@ El proyecto facilita la organización de la información académica en un solo s
 3. Abre `http://localhost:3000` en el navegador.
 4. En la primera ejecución, el terminal muestra las contraseñas aleatorias de las cuentas iniciales:
 ##
-usuario:admin      contraseña:AdminDemo123!
+usuario:admin          contraseña:AdminDemo123!
 ##
-usuario:usuario    contraseña:UsuarioDemo123!
+usuario:usuario        contraseña:UsuarioDemo123!
 ##
 Guárdalas. La base queda en `mi-api-personas/bd_personas.sqlite`.
 
